@@ -1,0 +1,162 @@
+.dis {
+    display: flex;
+    justify-content: flex-start;
+    gap: 50px;
+    margin-left: 120px;
+    margin-top: 50px;
+}
+
+.All-Plants {
+    width: 310px;
+    height: 774px;
+    background-color: #f6f6f6;
+    border-radius: 10px;
+    padding: 10px;
+}
+
+.span1 {
+    color: green;
+}
+
+.pin1 {
+    padding: 25px 40px;
+}
+
+.btn2 {
+    width: 90px;
+    height: 35px;
+    margin-left: 35px;
+    background-color: #45a358;
+    border-radius: 6px;
+    margin-top: 3px;
+    border: none;
+    color: white;
+    cursor: pointer;
+}
+
+.ing1 {
+    width: 370px;
+    height: 470px;
+    margin-left: -40px;
+    margin-top: 53px;
+    border-radius: 10px;
+}
+
+.divli1, .divli2 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 70px;
+}
+
+.divli2 {
+    margin-top: 125px;
+}
+
+.imgg1, .imgg2, .imgg3, .imgg4, .imgg5, .imgg6, .imgg7, .imgg8, .imgg9 {
+    width: 258px;
+    height: 300px;
+    padding: 240px 80px 7px 100px;
+    background-color: #fbfbfb;
+    background-size: 110% 100%;
+    background-repeat: no-repeat;
+    position: relative;
+    box-sizing: border-box;
+}
+
+.imgg1 { background-image: url(../../assets/image\ 1.png); background-color: #a5a3a3;}
+.imgg2 { background-image: url(../../assets/product-21-320x320\ 1.png); background-color: #a5a3a3;}
+.imgg3 { background-image: url(../../assets/image\ 2.png); background-color: #a5a3a3;}
+.imgg4 { background-image: url(../../assets/01\ 1.png); }
+.imgg5 { background-image: url(../../assets/image\ 7.png); }
+.imgg6 { background-image: url(../../assets/image\ 8.png); }
+.imgg7 { background-image: url(../../assets/image\ 9.png); }
+.imgg8 { background-image: url(../../assets/image\ 1.png); }
+.imgg9 { background-image: url(../../assets/image\ 2.png); } /* 9-rasm yo'li (agar boshqa rasm bo'lsa, nomini o'zgartirasiz) */
+
+.imgg1 i, .imgg2 i, .imgg3 i, .imgg4 i, .imgg5 i, .imgg6 i, .imgg7 i, .imgg8 i, .imgg9 i {
+    font-size: 25px;
+}
+
+.imgg1 .link, .imgg2 .link, .imgg3 .link, .imgg4 .link, .imgg5 .link, .imgg6 .link, .imgg7 .link, .imgg8 .link, .imgg9 .link {
+    text-decoration: none;
+}
+
+.imgg1 .linkk, .imgg2 .linkk, .imgg3 .linkk, .imgg4 .linkk, .imgg5 .linkk, .imgg6 .linkk, .imgg7 .linkk, .imgg8 .linkk, .imgg9 .linkk {
+    text-decoration: none;
+    color: #45a358;
+}
+
+.imgg1:hover .bolin, .imgg2:hover .bolin, .imgg3:hover .bolin, 
+.imgg4:hover .bolin, .imgg5:hover .bolin, .imgg6:hover .bolin, 
+.imgg7:hover .bolin, .imgg8:hover .bolin, .imgg9:hover .bolin {
+    opacity: 1;
+    visibility: visible;
+}
+
+.divinn {
+    width: 45px;
+    height: 35px;
+    background-color: #ffffff;
+    padding: 6px;
+    border-radius: 8px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.bolin {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    opacity: 0;
+    visibility: hidden;
+    transition: all 0.4s ease-in-out;
+}
+
+.pin12 {
+    color: #45a358;
+    margin-top: 3px;
+    font-weight: bold;
+}
+.divin3{
+    display: flex;
+    align-items: center;
+    width: 586px;
+    height: 270px;
+    background-color: #fbfbfb;
+    justify-content: space-between;
+    border-radius: 10px;
+}
+.btn3{
+    width: 150px;
+    height: 35px;
+    border-radius: 8px;
+    background-color: #45a358;
+    color: #f6f6f6;
+    margin-top: 25px;
+}
+.divv{
+    display: flex;
+    justify-content: space-between;
+    padding: 80px 120px;
+}
+.imggg{
+    width: 268px;
+    height: 196px;
+    border-radius: 5px;
+}
+.divvv{
+    width: 268px;
+    height: 167px;
+    padding: 9px 15px 12px 11px;
+    background-color: #fbfbfb;
+}
+.tips{
+    display: flex;
+    margin-top: 50px;
+    justify-content: space-between;
+    padding: 0px 120px;
+
+}

@@ -1,0 +1,30 @@
+.divgren{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding:27px 23px ;
+    width: 1260px;
+    height: 78px;
+    margin-left: 120px;
+    background-color: rgb(212, 228, 212);
+    border-radius: 8px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+.divgren p{
+    font-size: 14px;
+    color: #3d3d3d;
+    line-height: 22px;
+}
+.divs{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 5px 5px;
+    background-color: #f3f2f2;
+    width: 1260px;
+    margin-left: 120px;
+    border-radius: 10px;
+    height: 236px;
+    margin-bottom: 50px;
+}
