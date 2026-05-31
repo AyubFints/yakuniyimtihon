@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 
 function Account() {
-  const [activeTab, setActiveTab] = useState('Address'); // Default holatda Address bo'limi ochilishi uchun
+  const [activeTab, setActiveTab] = useState('Address');
   const [showPass, setShowPass] = useState({ current: false, new: false, confirm: false });
   const [sameAsBilling, setSameAsBilling] = useState(false);
 
@@ -15,7 +15,7 @@ function Account() {
     { name: 'Support', icon: 'fa-regular fa-life-ring' },
   ];
 
-  // Umumiy input stillari
+
   const inputStyle = {
     width: "100%",
     padding: "10px 12px",
@@ -37,7 +37,6 @@ function Account() {
   return (
     <div style={{ display: "flex", padding: "40px 120px", gap: "60px", fontFamily: "sans-serif", minHeight: "70vh" }}>
       
-      {/* CHAP TOMONDAGI MENYU */}
       <div style={{ width: "260px", backgroundColor: "#fbfbfb", padding: "15px 0", borderRadius: "5px", height: "fit-content" }}>
         <h3 style={{ padding: "0 20px", margin: "0 0 15px 0", color: "#3d3d3d", fontSize: "16px", fontWeight: "bold" }}>My Account</h3>
         <div style={{ display: "flex", flexDirection: "column" }}>
@@ -70,10 +69,9 @@ function Account() {
         </div>
       </div>
 
-      {/* O'NG TOMONDAGI DINAMIK KONTENT */}
       <div style={{ flex: 1 }}>
         
-        {/* 1. ADDRESS BO'LIMI (YANGI RASMDAGI DIZAYN) */}
+
         {activeTab === 'Address' && (
           <div>
             <div style={{ display: "flex", justifyContent: "span-between", alignItems: "center", marginBottom: "5px" }}>
@@ -145,7 +143,7 @@ function Account() {
               </button>
             </form>
 
-            {/* SHIPPING ADDRESS QISMI */}
+       
             <div style={{ marginTop: "50px", borderTop: "1px solid #eaeaea", paddingTop: "30px" }}>
               <div style={{ display: "flex", justifyContent: "span-between", alignItems: "center", marginBottom: "5px" }}>
                 <h3 style={{ margin: 0, color: "#3d3d3d", fontSize: "17px", fontWeight: "bold" }}>Shipping Address</h3>
@@ -166,7 +164,6 @@ function Account() {
           </div>
         )}
 
-        {/* 2. ACCOUNT DETAILS BO'LIMI (ESKI PERSONAL INFORMATION DIZAYNI) */}
         {activeTab === 'Account Details' && (
           <div>
             <h3 style={{ margin: "0 0 25px 0", color: "#3d3d3d", fontSize: "16px", fontWeight: "bold" }}>Personal Information</h3>
@@ -229,7 +226,7 @@ function Account() {
           </div>
         )}
 
-        {/* 3. BOSHQA BO'LIMLAR UCHUN BACKUP */}
+
         {activeTab !== 'Address' && activeTab !== 'Account Details' && (
           <div style={{ textAlign: "center", padding: "50px 0", color: "#727272" }}>
             <h3>{activeTab} bo'limi kontenti</h3>

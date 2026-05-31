@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import group from "../assets/Group.png";
-import { NavLink, Link, useNavigate } from "react-router-dom"; // 1. useNavigate qo'shildi
+import { NavLink, Link, useNavigate } from "react-router-dom"; 
 import "./header.css";
 
 function Header({ cart = [] }) {
@@ -9,15 +9,14 @@ function Header({ cart = [] }) {
   const [showPassword, setShowPassword] = useState(false);
   const [activeField, setActiveField] = useState(null);
 
-  const navigate = useNavigate(); // 2. Hookni ishga tushiramiz
+  const navigate = useNavigate(); 
 
   const totalItems = cart.reduce((sum, item) => sum + item.qty, 0);
 
-  // Register yoki Ijtimoiy tarmoqlar bosilganda ishlaydigan funksiya
   const handleRegisterSuccess = (e) => {
     if(e) e.preventDefault();
-    setIsOpen(false); // Modal oynani yopish
-    navigate('/account'); // To'liq ekranli account sahifasiga o'tish
+    setIsOpen(false); 
+    navigate('/account'); 
   };
 
   const socialButtonStyle = {
@@ -62,7 +61,7 @@ function Header({ cart = [] }) {
           <Link to="/cart" style={{ position: "relative", color: "black", textDecoration: "none" }}>
             <i className="fa-sharp fa-solid fa-cart-shopping"></i>
             {totalItems > 0 && (
-              <span className="cart-badge">{totalItems}</span>
+              <span className="cart-badge" style={{marginLeft:-10,width:10,height:5,background:"grey",borderRadius:50}}>{totalItems}</span>
             )}
           </Link>
           <button 
@@ -109,7 +108,7 @@ function Header({ cart = [] }) {
                 <button type="submit" style={{ width: "100%", padding: "12px", background: "#46a358", color: "#fff", border: "none", borderRadius: "5px", fontWeight: "bold", cursor: "pointer", marginTop: "10px", fontSize: "15px" }}>Login</button>
               </form>
             ) : (
-              // 3. Register formasi yuborilganda 'handleRegisterSuccess' ishlaydi
+
               <form onSubmit={handleRegisterSuccess} style={{ display: "flex", flexDirection: "column", gap: "16px" }}>
                 <p style={{ color: "#3d3d3d", fontSize: "13px", textAlign: "center", margin: "0 0 10px 0" }}>Enter your email and password to register.</p>
                 <input type="text" placeholder="Username" onFocus={() => setActiveField('regUser')} onBlur={() => setActiveField(null)} style={inputStyle('regUser')} required />
@@ -129,7 +128,7 @@ function Header({ cart = [] }) {
               <div style={{ flex: 1, height: "1px", backgroundColor: "#e5e5e5" }}></div>
             </div>
 
-            {/* 4. Google va Facebook bosilganda ham to'g'ridan to'g'ri o'tadi */}
+
             <div style={{ display: "flex", flexDirection: "column", gap: "12px" }}>
               <button type="button" onClick={handleRegisterSuccess} style={socialButtonStyle}>
                 <img src="https://images.unsplash.com/photo-1573804633927-bfcbcd909acd?w=20" alt="Google" style={{ width: 18 }} />
